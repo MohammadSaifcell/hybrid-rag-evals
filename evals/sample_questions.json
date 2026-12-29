@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is the patient's hemoglobin value?",
+    "ground_truth": "Read the hemoglobin value from the sample report."
+  },
+  {
+    "question": "What is the patient's glucose result?",
+    "ground_truth": "Read the glucose value from the sample report."
+  },
+  {
+    "question": "What is the report date?",
+    "ground_truth": "Read the report date from the sample report."
+  },
+  {
+    "question": "What is the patient's age?",
+    "ground_truth": "Read the age from the sample report."
+  },
+  {
+    "question": "Which tests are marked abnormal?",
+    "ground_truth": "List only tests marked abnormal in the report."
+  },
+  {
+    "question": "What is the reference range for the listed test?",
+    "ground_truth": "Use the range printed in the report."
+  },
+  {
+    "question": "What is the refund eligibility period?",
+    "ground_truth": "Use the company refund policy."
+  },
+  {
+    "question": "How can an employee request a refund?",
+    "ground_truth": "Use the company policy."
+  },
+  {
+    "question": "What documents are required for a refund?",
+    "ground_truth": "Use the company policy."
+  },
+  {
+    "question": "What is the refund processing timeline?",
+    "ground_truth": "Use the company policy."
+  },
+  {
+    "question": "Who approves a refund request?",
+    "ground_truth": "Use the company policy."
+  },
+  {
+    "question": "What is the leave application process?",
+    "ground_truth": "Use the HR policy."
+  },
+  {
+    "question": "How many casual leaves are allowed?",
+    "ground_truth": "Use the HR policy."
+  },
+  {
+    "question": "What is the attendance correction process?",
+    "ground_truth": "Use the HR policy."
+  },
+  {
+    "question": "What is the notice period?",
+    "ground_truth": "Use the HR policy."
+  },
+  {
+    "question": "What is the policy for late arrival?",
+    "ground_truth": "Use the HR policy."
+  },
+  {
+    "question": "What is the patient's platelet count?",
+    "ground_truth": "Read the platelet count from the sample report."
+  },
+  {
+    "question": "What is the patient's total cholesterol?",
+    "ground_truth": "Read the cholesterol result from the sample report."
+  },
+  {
+    "question": "What is the policy escalation contact?",
+    "ground_truth": "Use the HR/refund policy."
+  },
+  {
+    "question": "Does the uploaded document mention a diagnosis?",
+    "ground_truth": "Answer only if explicitly stated in the report."
+  }
+]
